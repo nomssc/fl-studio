@@ -1,0 +1,74 @@
+---
+whiskers:
+  version: "^2.10.0"
+  matrix:
+    - flavor
+  filename: "themes/Catppuccin {{flavor.name}}/Catppuccin {{flavor.name}}.flstheme"
+---
+{%- macro bgr(c) -%}{{ c.rgb.r + c.rgb.g * 256 + c.rgb.b * 65536 }}{%- endmacro bgr -%}
+{%- macro signed_bgr(c) -%}{{ c.rgb.r + c.rgb.g * 256 + c.rgb.b * 65536 - 16777216 }}{%- endmacro signed_bgr -%}
+{%- macro saturation(f) -%}{%- if f.identifier == "mocha" -%}248{%- else -%}256{%- endif -%}{%- endmacro saturation -%}
+{%- macro lightness(f) -%}{%- if f.identifier == "latte" -%}169{%- elif f.identifier == "frappe" -%}-58{%- elif f.identifier == "macchiato" -%}-66{%- else -%}-90{%- endif -%}{%- endmacro lightness -%}
+{%- macro contrast(f) -%}{%- if f.identifier == "frappe" -%}0{%- elif f.identifier == "mocha" -%}11{%- else -%}14{%- endif -%}{%- endmacro contrast -%}
+﻿Hue=-28
+Saturation={{ self::saturation(f=flavor) }}
+Lightness={{ self::lightness(f=flavor) }}
+Contrast={{ self::contrast(f=flavor) }}
+Text=255
+Selected={{ rosewater.int24 }}
+Highlight={{ self::bgr(c=mauve) }}
+Mute={{ self::bgr(c=sky) }}
+Option={{ self::bgr(c=sky) }}
+StepEven={{ self::bgr(c=rosewater) }}
+StepOdd={{ self::bgr(c=mauve) }}
+Lightmode={%- if flavor.light -%}1{%- else -%}0{%- endif %}
+OverrideClips=1
+TextColor={{ text.int24 }}
+Meter0={{ self::signed_bgr(c=mauve) }}
+Meter1={{ self::signed_bgr(c=mauve) }}
+Meter2={{ self::signed_bgr(c=rosewater) }}
+Meter3={{ self::signed_bgr(c=rosewater) }}
+Meter4={{ self::signed_bgr(c=red) }}
+Meter5={{ self::signed_bgr(c=red) }}
+WaveClr0={{ self::signed_bgr(c=red) }}
+WaveSpc0=0
+WaveClr1={{ self::signed_bgr(c=red) }}
+WaveSpc1=0.15
+WaveClr2={{ self::signed_bgr(c=rosewater) }}
+WaveSpc2=0.3
+WaveClr3={{ self::signed_bgr(c=rosewater) }}
+WaveSpc3=0.475
+WaveClr4={{ self::signed_bgr(c=mauve) }}
+WaveSpc4=0.9
+WaveClr5={{ self::signed_bgr(c=pink) }}
+WaveSpc5=1
+NoteColor0={{ self::bgr(c=rosewater) }}
+NoteColor1={{ self::bgr(c=rosewater) }}
+NoteColor2={{ self::bgr(c=rosewater) }}
+NoteColor3={{ self::bgr(c=rosewater) }}
+NoteColor4={{ self::bgr(c=mauve) }}
+NoteColor5={{ self::bgr(c=mauve) }}
+NoteColor6={{ self::bgr(c=mauve) }}
+NoteColor7={{ self::bgr(c=mauve) }}
+NoteColor8={{ self::bgr(c=sky) }}
+NoteColor9={{ self::bgr(c=sky) }}
+NoteColor10={{ self::bgr(c=sky) }}
+NoteColor11={{ self::bgr(c=sky) }}
+{% if flavor.light %}{% set note_accent = lavender %}{% else %}{% set note_accent = text %}{% endif -%}
+NoteColor12={{ self::bgr(c=note_accent) }}
+NoteColor13={{ self::bgr(c=note_accent) }}
+NoteColor14={{ self::bgr(c=note_accent) }}
+NoteColor15={{ self::bgr(c=note_accent) }}
+PRGridback={{ self::bgr(c=base) }}
+PRGridCustom=1
+PRGridContrast=50
+PLGridback={{ self::bgr(c=base) }}
+PLGridCustom=1
+PLGridContrast=50
+EEGridback=5129268
+EEGridCustom=0
+EEGridContrast=100
+BackMode=0
+BackPicFilename=Catppuccin {{flavor.name}}/background.png
+BackHTMLFileName=
+BackColor={{ self::bgr(c=base) }}

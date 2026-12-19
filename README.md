@@ -40,9 +40,9 @@
 > [!IMPORTANT]<br>
 > Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
 
-1. Download the `.zip` archive with flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
-2. Unarchive the downloaded archive.
-3. Move it to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
+1. Download the flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
+2. Unarchive it.
+3. Move the whole folder to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
 4. Open FL Studio and go to **Options** › **Theme Settings**.
 5. Pick the flavor you just imported.
 
@@ -55,7 +55,7 @@
 &nbsp;
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" />
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true"/>
 </p>
 
 <p align="center">
@@ -63,5 +63,5 @@
 </p>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/catppuccin/blob/main/LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
+	<a href="LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
 </p>
