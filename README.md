@@ -1,9 +1,6 @@
 <h3 align="center">
 	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/logos/exports/1544x1544_circle.png" width="100" alt="Logo"/><br/>
-</h3>
-
-<h3 align="center">
-	Catppuccin for <a href="https://www.image-line.com">FL Studio</a>
+  Catppuccin for <a href="https://www.image-line.com">FL Studio</a>
 </h3>
 
 <p align="center">
@@ -12,15 +9,11 @@
 	<a href="https://github.com/nomssc/flstudio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/flstudio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
-&nbsp;
-
 <p align="center">
 	<img src="assets/banners/grid.webp"/>
 </p>
 
-&nbsp;
-
-### Showcase
+## Previews
 
 <details>
 <summary>🌻 Latte</summary>
@@ -42,22 +35,20 @@
 <img src="assets/previews/mocha.webp"/>
 </details>
 
-&nbsp;
-
-### Installation
+## Usage
 
 > [!IMPORTANT]<br>
 > Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
 
 1. Download the `.zip` archive with flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
-2. Unarchive.
-3. Move it to `Documents › Image-Line › FL Studio › Settings › Themes`.
-4. Open FL Studio and go to `Options › Theme Settings`.
-5. Pick the flavor you just added.
+2. Unarchive the downloaded archive.
+3. Move it to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
+4. Open FL Studio and go to **Options** › **Theme Settings**.
+5. Pick the flavor you just imported.
 
 &nbsp;
 
-### Author
+## 💝 Thanks to
 
 - [nomssc](https://github.com/nomssc)
 
@@ -68,9 +59,9 @@
 </p>
 
 <p align="center">
-	Copyright &copy; Since 2021 <a href="https://github.com/catppuccin" target="_blank">Catppuccin Org.</a>
+	Copyright &copy; 2021-present <a href="https://github.com/catppuccin" target="_blank">Catppuccin Org</a>
 </p>
 
 <p align="center">
-	<a href="LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
+	<a href="https://github.com/catppuccin/catppuccin/blob/main/LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
 </p>
