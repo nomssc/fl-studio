@@ -4,9 +4,9 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/nomssc/flstudio/stargazers"><img src="https://img.shields.io/github/stars/nomssc/flstudio?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/nomssc/flstudio/issues"><img src="https://img.shields.io/github/issues/nomssc/flstudio?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/nomssc/flstudio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/flstudio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/fl-studio/stargazers"><img src="https://img.shields.io/github/stars/nomssc/flstudio?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/fl-studio/issues"><img src="https://img.shields.io/github/issues/nomssc/flstudio?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/fl-studio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/flstudio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -40,7 +40,7 @@
 > [!IMPORTANT]<br>
 > Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
 
-1. Download the flavor of your choice from [Releases](https://github.com/nomssc/flstudio/releases).
+1. Download the flavor of your choice from [Releases](https://github.com/nomssc/fl-studio/releases).
 2. Unarchive it.
 3. Move the whole folder to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
 4. Open FL Studio and go to **Options** › **Theme Settings**.
