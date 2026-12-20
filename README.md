@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-	<img src="assets/banners/grid.webp"/>
+	<img src="assets/banners/stack.webp"/>
 </p>
 
 ## Previews
