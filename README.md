@@ -4,9 +4,9 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/nomssc/fl-studio/stargazers"><img src="https://img.shields.io/github/stars/nomssc/flstudio?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/nomssc/fl-studio/issues"><img src="https://img.shields.io/github/issues/nomssc/flstudio?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/nomssc/fl-studio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/flstudio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/fl-studio/stargazers"><img src="https://img.shields.io/github/stars/nomssc/fl-studio?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/fl-studio/issues"><img src="https://img.shields.io/github/issues/nomssc/fl-studio?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/nomssc/fl-studio/contributors"><img src="https://img.shields.io/github/contributors/nomssc/fl-studio?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
 <p align="center">
