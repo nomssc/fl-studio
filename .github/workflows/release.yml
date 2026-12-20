@@ -30,7 +30,9 @@ jobs:
           cd themes
           for dir in */; do
             dir="${dir%/}"
-            zip -r "../dist/${dir}.zip" "${dir}" -x "*.DS_Store"
+            name="${dir#Catppuccin }"
+            name="${name//é/e}"
+            zip -r "../dist/${name}.zip" "${dir}" -x "*.DS_Store"
           done
 
       - name: Extract Changelog
@@ -52,9 +54,13 @@ jobs:
             }
             /^##[[:space:]]/ {
               if (found) exit
-              if (normalize($0) == version) found = 1
+              if (normalize($0) == version) { found = 1; next }
             }
-            found { print }
+            found {
+              if (!started && $0 ~ /^[[:space:]]*$/) next
+              started = 1
+              print
+            }
           ' CHANGELOG.md > release-notes.md
           if [ ! -s release-notes.md ]; then
             echo "::error::No section for '${GITHUB_REF_NAME}' found in CHANGELOG.md. Add a '## [${version}]' heading."
