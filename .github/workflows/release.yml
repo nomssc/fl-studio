@@ -1,0 +1,71 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Whiskers
+        uses: catppuccin/setup-whiskers@v2
+
+      - name: Generate Themes
+        run: whiskers fl-studio.tera
+
+      - name: Archive Themes
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cd themes
+          for dir in */; do
+            dir="${dir%/}"
+            zip -r "../dist/${dir}.zip" "${dir}" -x "*.DS_Store"
+          done
+
+      - name: Extract Changelog
+        run: |
+          set -euo pipefail
+          if [ ! -f CHANGELOG.md ]; then
+            echo "::error::CHANGELOG.md not found in the repository root"
+            exit 1
+          fi
+          version="${GITHUB_REF_NAME#v}"
+          awk -v version="${version}" '
+            function normalize(s) {
+              sub(/^##[[:space:]]*/, "", s)
+              sub(/^\[/, "", s)
+              sub(/\].*$/, "", s)
+              sub(/[[:space:]].*$/, "", s)
+              sub(/^v/, "", s)
+              return s
+            }
+            /^##[[:space:]]/ {
+              if (found) exit
+              if (normalize($0) == version) found = 1
+            }
+            found { print }
+          ' CHANGELOG.md > release-notes.md
+          if [ ! -s release-notes.md ]; then
+            echo "::error::No section for '${GITHUB_REF_NAME}' found in CHANGELOG.md. Add a '## [${version}]' heading."
+            exit 1
+          fi
+
+      - name: Publish Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "${GITHUB_REF_NAME}" \
+            --title "${GITHUB_REF_NAME}" \
+            --notes-file release-notes.md \
+            dist/*.zip
