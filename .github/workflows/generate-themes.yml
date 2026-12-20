@@ -1,0 +1,42 @@
+name: generate-themes
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: generate-themes
+  cancel-in-progress: true
+
+jobs:
+  regenerate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Whiskers
+        uses: catppuccin/setup-whiskers@v2
+
+      - name: Generate Themes
+        run: whiskers fl-studio.tera
+
+      - name: Commit Changes
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- themes)" ]; then
+            echo "Themes are already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A themes
+          git commit -m "chore: regenerate themes from fl-studio.tera [skip ci]"
+          git push origin HEAD:main
