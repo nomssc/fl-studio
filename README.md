@@ -10,29 +10,29 @@
 </p>
 
 <p align="center">
-	<img src="assets/banners/composite.webp"/>
+	<img src="assets/preview.webp"/>
 </p>
 
 ## Previews
 
 <details>
 <summary>🌻 Latte</summary>
-<img src="assets/previews/latte.webp"/>
+<img src="assets/latte.webp"/>
 </details>
 
 <details>
 <summary>🪴 Frappé</summary>
-<img src="assets/previews/frappe.webp"/>
+<img src="assets/frappe.webp"/>
 </details>
 
 <details>
 <summary>🌺 Macchiato</summary>
-<img src="assets/previews/macchiato.webp"/>
+<img src="assets/macchiato.webp"/>
 </details>
 
 <details>
 <summary>🌿 Mocha</summary>
-<img src="assets/previews/mocha.webp"/>
+<img src="assets/mocha.webp"/>
 </details>
 
 ## Usage
@@ -40,11 +40,12 @@
 > [!IMPORTANT]<br>
 > Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
 
-1. Download the flavor of your choice from [Releases](https://github.com/nomssc/fl-studio/releases).
-2. Unarchive it.
-3. Move the whole folder to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
-4. Open FL Studio and go to **Options** › **Theme Settings**.
-5. Pick the flavor you just imported.
+1. Download the repository using **Code** › **Download ZIP** (or clone it with git) and extract the archive if needed.
+2. Move the flavor folder of your choice from [`themes/`](./themes) (for example, `Catppuccin Mocha`) to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
+3. Open FL Studio and go to **Options** › **Theme Settings**.
+4. Pick the flavor you just imported.
+
+To package every flavor as a zip archive, run `./scripts/package.sh` after cloning the repository; the archives will be written to `dist/`.
 
 &nbsp;
 
