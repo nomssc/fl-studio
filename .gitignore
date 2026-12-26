@@ -5,12 +5,12 @@
 #  /___/        /___/
 #
 
-# -> DIRECTORIES
-
-cmd
-
 # -> MISC
 
 *.DS_Store
 
 .zed
+
+# -> DIRECTORIES
+
+dist
