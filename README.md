@@ -47,8 +47,6 @@
 
 To package every flavor as a zip archive, run `./scripts/package.sh` after cloning the repository; the archives will be written to `dist/`.
 
-&nbsp;
-
 ## 💝 Thanks to
 
 - [nomssc](https://github.com/nomssc)
