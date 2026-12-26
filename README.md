@@ -41,11 +41,11 @@
 > Requires FL Studio 21 or later. `.flstheme` support is not available in earlier versions.
 
 1. Download the repository using **Code** › **Download ZIP** (or clone it with git) and extract the archive if needed.
-2. Move the flavor folder of your choice from [`themes/`](./themes) (for example, `Catppuccin Mocha`) to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
+2. Move the flavor folder of your choice from [`themes`](./themes) (for example, `Catppuccin Mocha`) to **Documents** › **Image-Line** › **FL Studio** › **Settings** › **Themes**.
 3. Open FL Studio and go to **Options** › **Theme Settings**.
 4. Pick the flavor you just imported.
 
-To package every flavor as a zip archive, run `./scripts/package.sh` after cloning the repository; the archives will be written to `dist/`.
+To package every flavor as a zip archive, run `./scripts/package.sh` after cloning the repository; the archives will be written to `dist`.
 
 ## 💝 Thanks to
 
